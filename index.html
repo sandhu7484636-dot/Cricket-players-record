@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cricket Player Records</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="hero-inner"><p class="eyebrow">PLAYER DATABASE • PERFORMANCE TRACKER</p><h1>Cricket Player <span>Records</span></h1><p>Manage player profiles, teams and career batting records in one place.</p><div class="hero-stats"><div><strong id="totalPlayers">—</strong><small>Players</small></div><div><strong id="totalRuns">—</strong><small>Total runs</small></div><div><strong id="totalTeams">—</strong><small>Teams</small></div></div></div></header>
+<main>
+<section class="panel"><div class="section-heading"><div><p class="eyebrow">NEW ENTRY</p><h2>Add Player Record</h2></div><span class="tag">PLAYER FORM</span></div>
+<form id="playerForm" class="form-grid">
+<label>Player Name<input name="playerName" required placeholder="e.g. Babar Azam"></label>
+<label>Jersey Number<input name="jerseyNo" type="number" min="0" required placeholder="e.g. 56"></label>
+<label>Team<input name="team" required placeholder="e.g. Pakistan"></label>
+<label>Role<select name="role" required><option value="">Select role</option><option>Batsman</option><option>Bowler</option><option>All-Rounder</option><option>Wicketkeeper</option></select></label>
+<label>Matches<input name="matches" type="number" min="0" required placeholder="e.g. 120"></label>
+<label>Runs<input name="runs" type="number" min="0" required placeholder="e.g. 6000"></label>
+<div class="form-actions"><button class="primary" type="submit">＋ Add Player</button><span id="formMessage" class="message"></span></div>
+</form></section>
+<section class="panel"><div class="section-heading"><div><p class="eyebrow">FIND A PLAYER</p><h2>Search Records</h2></div></div>
+<div class="search-row"><select id="searchField"><option value="_id">Database ID</option><option value="jerseyNo">Jersey Number</option><option value="playerName">Player Name</option><option value="team">Team</option><option value="role">Role</option></select><input id="searchQuery" placeholder="Enter search value"><button id="searchBtn" class="primary">Search</button><button id="clearBtn" class="secondary">Show All</button></div><p id="searchMessage" class="muted">Search by any one of the five fields.</p></section>
+<section class="records"><div class="section-heading"><div><p class="eyebrow">DATABASE</p><h2>All Player Records</h2></div><button id="refreshBtn" class="secondary">↻ Refresh</button></div><div class="table-wrap"><table><thead><tr><th>Database ID</th><th>Player</th><th>Jersey</th><th>Team</th><th>Role</th><th>Matches</th><th>Runs</th><th>Actions</th></tr></thead><tbody id="playersBody"><tr><td colspan="8">Loading records…</td></tr></tbody></table></div></section>
+</main><footer>CRICKET PLAYER RECORD MANAGEMENT SYSTEM <span>• MIDTERM PROJECT</span></footer><script src="app.js"></script>
+</body></html>
