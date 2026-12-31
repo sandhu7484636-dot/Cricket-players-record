@@ -1,1 +1,75 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cricket Player Records</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Cricket Player Records</h1>
+  <p>Player Record Management System - Midterm Project</p>
+  <div class="stats">
+    <div><strong id="totalPlayers">0</strong><br>Players</div>
+    <div><strong id="totalRuns">0</strong><br>Total Runs</div>
+    <div><strong id="totalTeams">0</strong><br>Teams</div>
+  </div>
+</header>
+
+<main>
+<section class="panel">
+<h2>Add New Player</h2>
+<form id="playerForm">
+<input name="playerName" placeholder="Player Name" required>
+<input name="jerseyNo" type="number" placeholder="Jersey Number" required>
+<input name="team" placeholder="Team" required>
+<select name="role" required>
+<option value="">Select Role</option>
+<option>Batsman</option>
+<option>Bowler</option>
+<option>All-Rounder</option>
+<option>Wicketkeeper</option>
+</select>
+<input name="matches" type="number" placeholder="Matches" required>
+<input name="runs" type="number" placeholder="Runs" required>
+<button type="submit">Add Player</button>
+</form>
+</section>
+
+<section class="panel">
+<h2>Search Players</h2>
+<select id="searchField">
+<option value="playerName">Player Name</option>
+<option value="team">Team</option>
+<option value="role">Role</option>
+<option value="jerseyNo">Jersey Number</option>
+</select>
+<input id="searchQuery" placeholder="Enter search value">
+<button id="searchBtn">Search</button>
+<button id="clearBtn">Show All</button>
+</section>
+
+<section class="panel">
+<h2>All Player Records</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Player</th><th>Jersey</th><th>Team</th>
+<th>Role</th><th>Matches</th><th>Runs</th><th>Actions</th>
+</tr>
+</thead>
+<tbody id="playersBody"></tbody>
+</table>
+</div>
+</section>
+</main>
+
+<footer>Cricket Player Record Management System | Midterm Project</footer>
+<script src="app.js"></script>
+</body>
+</html>
+
